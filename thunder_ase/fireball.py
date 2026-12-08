@@ -715,13 +715,29 @@ class Fireball(GenerateFireballInput, Calculator):
         with open(filename, 'w') as f:
             f.write(content)
 
-    def dynamics(self, dyn, **kwargs):
+    def dynamics(self, dyn, *, socket_velocities=False, **kwargs):
+        """Run ASE dynamics, optionally exchanging velocities with Fireball.
+
+        ``socket_velocities=True`` requires ``ipi=1`` and a Fireball binary
+        built with the matching socket extension. The first reply's velocities
+        are recorded but are not used to replace ASE's initial momenta.
+        """
+        if socket_velocities and self.options_params.get('ipi') != 1:
+            raise ValueError('socket_velocities=True requires ipi=1.')
         if self.options_params.get('ipi') == 1:
             atoms = dyn.atoms
             kwargs.setdefault('steps', self.options_params.get('nstepf', DEFAULT_MAX_STEPS))
-            # set FIREBALL nstepf option, unless it will stop after 1 step.
-            self.options_params['nstepf'] = kwargs['steps'] + 1
-            with SocketIOCalculator(self, log=None, unixsocket=self.socket) as calc:
+            force_frames = kwargs['steps'] + 1
+            calculator = SocketIOCalculator
+            if socket_velocities:
+                from thunder_ase.velocity_socket import VelocitySocketIOCalculator
+                calculator = VelocitySocketIOCalculator
+                # Velocity Verlet can ask for forces at both half- and
+                # full-step velocities even when the coordinates are identical.
+                force_frames = max(2 * kwargs['steps'] + 1,
+                                   self.options_params.get('nstepf', 1))
+            self.options_params['nstepf'] = force_frames
+            with calculator(self, log=None, unixsocket=self.socket) as calc:
                 atoms.calc = calc
                 dyn.run(**kwargs)
         else:
