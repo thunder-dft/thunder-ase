@@ -1,0 +1,25 @@
+Al                                     atomic symbol 
+13                                     atomic number 
+26.982                                 atomic mass 
+ 3.00                                  number of valence electrons 
+basis/013.pp                           pseudopotential filename 
+basis/013_600.na0                      neutral atom filename 
+3                                      number of shells 
+0                                      l of the shell 
+ 2.00                                  occupation number of the shell
+6.00                                   cutoff 
+basis/013_600.wf1                      wavefunction filename 
+basis/013_600.na1                      orbital potential filename 
+1                                      l of the shell 
+ 1.00                                  occupation number of the shell
+6.00                                   cutoff 
+basis/013_600.wf2                      wavefunction filename 
+basis/013_600.na2                      orbital potential filename 
+2                                      l of the shell 
+ 0.00                                  occupation number of the shell
+6.00                                   cutoff 
+basis/013_600.wf3                      wavefunction filename 
+basis/013_600.na3                      orbital potential filename 
+2                                      for xc - shell of changed charge 
+0.5                                    dq of the changed shell for xc 
+0.125  0.125
