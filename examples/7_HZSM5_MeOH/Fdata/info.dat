@@ -1,0 +1,82 @@
+  H-ZSM-5 / methanol trial: QMD + experimental Al BLYP                  
+           5  - Number of species 
+======================================================================
+   1       - Species Number and Element 
+  H        - Elemental Symbol
+   1       - Nuclear Z 
+   1.008   - Atomic Mass 
+   1       - Number of shells 
+   0
+   1.00
+   4.00
+   1       - Number of shells (Pseudopotential) 
+   0
+   0.20
+  basis/001_400.wf1   
+  basis/001_400.na0     basis/001_400.na1   
+       0.00000   - Atomic energy 
+======================================================================
+======================================================================
+   2       - Species Number and Element 
+  C        - Elemental Symbol
+   6       - Nuclear Z 
+  12.011   - Atomic Mass 
+   2       - Number of shells 
+   0  1
+   2.00   2.00
+   4.00   4.50
+   2       - Number of shells (Pseudopotential) 
+   0  1
+   0.87
+  basis/006_400.wf1     basis/006_450.wf2   
+  basis/006_450.na0     basis/006_400.na1     basis/006_450.na2   
+       0.00000   - Atomic energy 
+======================================================================
+======================================================================
+   3       - Species Number and Element 
+  O        - Elemental Symbol
+   8       - Nuclear Z 
+  15.999   - Atomic Mass 
+   2       - Number of shells 
+   0  1
+   2.00   4.00
+   3.30   3.80
+   2       - Number of shells (Pseudopotential) 
+   0  1
+   0.71
+  basis/008_330.wf1     basis/008_380.wf2   
+  basis/008_380.na0     basis/008_330.na1     basis/008_380.na2   
+    -423.00419   - Atomic energy 
+======================================================================
+======================================================================
+   4       - Species Number and Element 
+  Al       - Elemental Symbol
+  13       - Nuclear Z 
+  26.982   - Atomic Mass 
+   3       - Number of shells 
+   0  1  2
+   2.00   1.00   0.00
+   6.00   6.00   6.00
+   2       - Number of shells (Pseudopotential) 
+   0  1
+   1.99
+  basis/013_600.wf1     basis/013_600.wf2     basis/013_600.wf3   
+  basis/013_600.na0     basis/013_600.na1     basis/013_600.na2     basis/013_600.na3   
+     -38.39212   - Atomic energy 
+======================================================================
+======================================================================
+   5       - Species Number and Element 
+  Si       - Elemental Symbol
+  14       - Nuclear Z 
+  28.090   - Atomic Mass 
+   2       - Number of shells 
+   0  1
+   1.00   3.00
+   5.60   6.40
+   2       - Number of shells (Pseudopotential) 
+   0  1
+   1.67
+  basis/014_560.wf1     basis/014_640.wf2   
+  basis/014_640.na0     basis/014_560.na1     basis/014_640.na2   
+       0.00000   - Atomic energy 
+======================================================================

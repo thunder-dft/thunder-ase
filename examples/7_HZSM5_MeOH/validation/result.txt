@@ -1,0 +1,2 @@
+PASS: HDF5; 297 atoms; Fdata Z=1,6,8,13,14; SCF 7.350e-07<=1.000e-06; finite energy and 297 force vectors
+Fdata.h5 SHA256: 1b0fca2cfa19b10254100c08a92e5493e1273534a7069c2ca7d4076d800aef41
